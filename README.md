@@ -174,6 +174,7 @@ No bloat — only what's genuinely useful.
 - [masonr/yet-another-bench-script](https://github.com/masonr/yet-another-bench-script) — Script to benchmark Linux server disk, network, and CPU
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) — Self-hosted remote desktop alternative to TeamViewer
 - [TwiN/gatus](https://github.com/TwiN/gatus) — Self-hosted developer status page with alerting
+- [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy) — Self-hosted WireGuard VPN with a web admin UI
 
 ## Fun
 
