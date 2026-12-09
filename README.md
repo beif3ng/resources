@@ -81,6 +81,7 @@ No bloat — only what's genuinely useful.
 
 - [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide) — Smarter cd command with frecency-based navigation [🎓](https://missing.csail.mit.edu/2026/course-shell/)
 - [eza-community/eza](https://github.com/eza-community/eza) — Modern replacement for ls [🎓](https://missing.csail.mit.edu/2026/course-shell/)
+- [jarun/nnn](https://github.com/jarun/nnn) — Tiny, fast terminal file manager with plugins
 - [junegunn/fzf](https://github.com/junegunn/fzf) — Command-line fuzzy finder [🎓](https://missing.csail.mit.edu/2026/command-line-environment/)
 - [sharkdp/bat](https://github.com/sharkdp/bat) — cat replacement with syntax highlighting [🎓](https://missing.csail.mit.edu/2026/course-shell/)
 - [sxyazi/yazi](https://github.com/sxyazi/yazi) — Fast terminal file manager with previews
@@ -220,6 +221,7 @@ No bloat — only what's genuinely useful.
 - [obsproject/obs-studio](https://github.com/obsproject/obs-studio) — Screen recording and live streaming
 - [readest/readest](https://github.com/readest/readest) — Cross-platform ebook reader with a modern interface
 - [rendercv/rendercv](https://github.com/rendercv/rendercv) — CV/resume generator from YAML to PDF
+- [wox-launcher/wox](https://github.com/wox-launcher/wox) — Cross-platform app launcher and file search with plugins (Raycast/Alfred alternative)
 
 ### Browser
 
