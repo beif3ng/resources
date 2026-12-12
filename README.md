@@ -56,7 +56,7 @@ No bloat — only what's genuinely useful.
 - [gitattributes/gitattributes](https://github.com/gitattributes/gitattributes) — Collection of .gitattributes templates
 - [github/gitignore](https://github.com/github/gitignore) — Collection of .gitignore templates
 - [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) — Computer science papers to read and discuss
-- [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life) — List of free resources and services for developers
+- [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) — List of SaaS, PaaS and IaaS with free tiers for developers
 
 ## Web
 
