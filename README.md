@@ -126,7 +126,6 @@ No bloat — only what's genuinely useful.
 - [BCUninstaller/Bulk-Crap-Uninstaller](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller) — Bulk application uninstaller for Windows
 - [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) — All-in-one Windows utility for setup, tweaks, and fixes
 - [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI) — GUI frontend for Windows package managers
-- [ionuttbara/windows-defender-remover](https://github.com/ionuttbara/windows-defender-remover) — Tool to fully remove Windows Defender on Windows 8–11
 - [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) — Open-source Windows and Office activation scripts
 - [microsoft/winget-cli](https://github.com/microsoft/winget-cli) — Windows Package Manager CLI
 - [pbatard/rufus](https://github.com/pbatard/rufus) — Bootable USB drive creation utility
