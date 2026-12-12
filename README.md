@@ -101,7 +101,6 @@ No bloat — only what's genuinely useful.
 ### Helpers
 
 - [charmbracelet/glow](https://github.com/charmbracelet/glow) — Markdown renderer for the terminal
-- [nvbn/thefuck](https://github.com/nvbn/thefuck) — Auto-corrects previous console commands
 - [tldr-pages/tldr](https://github.com/tldr-pages/tldr) — Collaborative cheatsheets for console commands [🎓](https://missing.csail.mit.edu/2026/command-line-environment/)
 
 ### Guides
@@ -189,7 +188,6 @@ No bloat — only what's genuinely useful.
 - [d2phap/ImageGlass](https://github.com/d2phap/ImageGlass) — Fast image viewer for 90+ formats
 - [imputnet/cobalt](https://github.com/imputnet/cobalt) — Media downloader for various platforms
 - [jhj0517/Whisper-WebUI](https://github.com/jhj0517/Whisper-WebUI) — Web UI for generating subtitles with Whisper
-- [nari-labs/dia](https://github.com/nari-labs/dia) — TTS model for realistic dialogue generation
 - [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) — Open-source CapCut alternative
 - [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) — Ad-free open-source BitTorrent client
 - [Stremio/stremio-web](https://github.com/Stremio/stremio-web) — Media center with addon-based streaming and Trakt sync
