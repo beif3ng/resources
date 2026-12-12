@@ -149,7 +149,6 @@ No bloat — only what's genuinely useful.
 - [0x7c13/Notepads](https://github.com/0x7c13/Notepads) — Modern lightweight text editor for Windows
 - [File-New-Project/EarTrumpet](https://github.com/File-New-Project/EarTrumpet) — Per-app volume control for Windows
 - [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) — App launcher and file search for Windows
-- [henrypp/memreduct](https://github.com/henrypp/memreduct) — Lightweight real-time memory management tool for Windows
 - [hiyohiyo/CrystalDiskInfo](https://github.com/hiyohiyo/CrystalDiskInfo) — Disk health monitor based on S.M.A.R.T. data
 - [M2Team/NanaZip](https://github.com/M2Team/NanaZip) — Modern 7-Zip derivative for Windows
 - [microsoft/PowerToys](https://github.com/microsoft/PowerToys) — Set of Windows power-user utilities (window zones, bulk rename, color picker, and more)
