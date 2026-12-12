@@ -196,9 +196,10 @@ No bloat — only what's genuinely useful.
 ### Developer
 
 - [3b1b/manim](https://github.com/3b1b/manim) — Python animation engine for math visualizations
-- [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) — Collection of online tools for developers
 - [DevToys-app/DevToys](https://github.com/DevToys-app/DevToys) — Offline developer utility toolkit
 - [djlint/djLint](https://github.com/djlint/djLint) — Formatter and linter for HTML templates (Jinja, Django, and more)
+- [gchq/CyberChef](https://github.com/gchq/CyberChef) — Web app for encoding, encryption, compression and data analysis
+- [sharevb/it-tools](https://github.com/sharevb/it-tools) — Collection of online tools for developers, actively maintained fork of it-tools
 - [SimeonGriggs/tints.dev](https://github.com/SimeonGriggs/tints.dev) — 11-color Palette Generator and API for Tailwind CSS
 
 ### Diagrams
