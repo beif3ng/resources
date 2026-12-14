@@ -114,7 +114,7 @@ No bloat — only what's genuinely useful.
 - [futo-org/android-keyboard](https://github.com/futo-org/android-keyboard) — Offline, privacy-focused Android keyboard, source-available
 - [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) — Debloat Android/Google TV over ADB and swap in a clean launcher, with one-line restore
 - [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) — Display and control your Android device
-- [ReVanced/revanced-manager](https://github.com/ReVanced/revanced-manager) — Android app for applying ReVanced patches
+- [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager) — Android app for applying Morphe patches
 - [termux/termux-app](https://github.com/termux/termux-app) — Terminal emulator and Linux environment for Android
 
 ## Windows
