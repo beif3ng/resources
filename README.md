@@ -13,6 +13,7 @@ No bloat — only what's genuinely useful.
 - [Dev References](#dev-references)
 - [Web](#web)
 - [CLI Tools](#cli-tools)
+- [VS Code](#vs-code)
 - [Android](#android)
 - [Windows](#windows)
 - [Self-hosting](#self-hosting)
@@ -94,6 +95,7 @@ No bloat — only what's genuinely useful.
 
 ### Dev
 
+- [astral-sh/ruff](https://github.com/astral-sh/ruff) — Fast Python linter and formatter [🎓](https://missing.csail.mit.edu/2026/code-quality/)
 - [astral-sh/uv](https://github.com/astral-sh/uv) — Fast Python package and project manager [🎓](https://missing.csail.mit.edu/2026/shipping-code/)
 - [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) — Terminal UI for git: staging hunks, commits, interactive rebase
 - [micro-editor/micro](https://github.com/micro-editor/micro) — Modern terminal-based text editor
@@ -108,6 +110,28 @@ No bloat — only what's genuinely useful.
 
 - [ibraheemdev/modern-unix](https://github.com/ibraheemdev/modern-unix) — Modern alternatives to common Unix commands
 - [jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) — Command-line fluency guide
+
+## VS Code
+
+### Editor
+
+- [gitkraken/vscode-gitlens](https://github.com/gitkraken/vscode-gitlens) — Git blame, history and comparisons inside the editor
+- [prettier/prettier-vscode](https://github.com/prettier/prettier-vscode) — Prettier code formatter integration
+- [streetsidesoftware/vscode-spell-checker](https://github.com/streetsidesoftware/vscode-spell-checker) — Spell checker for code and text, with language dictionaries
+- [usernamehw/vscode-error-lens](https://github.com/usernamehw/vscode-error-lens) — Shows errors and warnings inline, next to the code
+
+### Languages
+
+- [DavidAnson/vscode-markdownlint](https://github.com/DavidAnson/vscode-markdownlint) — Markdown linting and style checking
+- [microsoft/vscode-python](https://github.com/microsoft/vscode-python) — Python support: IntelliSense, debugging, environments
+- [redhat-developer/vscode-yaml](https://github.com/redhat-developer/vscode-yaml) — YAML support with schema validation
+- [tamasfe/taplo](https://github.com/tamasfe/taplo) — TOML toolkit, powers the Even Better TOML extension
+- [yzhang-gh/vscode-markdown](https://github.com/yzhang-gh/vscode-markdown) — Markdown All in One: shortcuts, TOC, list editing, preview
+
+### Look
+
+- [catppuccin/vscode](https://github.com/catppuccin/vscode) — Soothing pastel theme
+- [catppuccin/vscode-icons](https://github.com/catppuccin/vscode-icons) — Matching file icons
 
 ## Android
 
