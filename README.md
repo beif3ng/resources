@@ -79,10 +79,12 @@ No bloat — only what's genuinely useful.
 ### File & Navigation
 
 - [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide) — Smarter cd command with frecency-based navigation [🎓](https://missing.csail.mit.edu/2026/course-shell/)
+- [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) — Fast recursive grep that respects .gitignore [🎓](https://missing.csail.mit.edu/2026/course-shell/)
 - [eza-community/eza](https://github.com/eza-community/eza) — Modern replacement for ls [🎓](https://missing.csail.mit.edu/2026/course-shell/)
 - [jarun/nnn](https://github.com/jarun/nnn) — Tiny, fast terminal file manager with plugins
 - [junegunn/fzf](https://github.com/junegunn/fzf) — Command-line fuzzy finder [🎓](https://missing.csail.mit.edu/2026/command-line-environment/)
 - [sharkdp/bat](https://github.com/sharkdp/bat) — cat replacement with syntax highlighting [🎓](https://missing.csail.mit.edu/2026/course-shell/)
+- [sharkdp/fd](https://github.com/sharkdp/fd) — Simple, fast alternative to find [🎓](https://missing.csail.mit.edu/2026/course-shell/)
 - [sxyazi/yazi](https://github.com/sxyazi/yazi) — Fast terminal file manager with previews
 
 ### System
