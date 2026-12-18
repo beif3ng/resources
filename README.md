@@ -42,6 +42,8 @@ No bloat — only what's genuinely useful.
 ### Practice
 
 - [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) — Tutorials for recreating popular technologies from scratch
+- [jingyaogong/minimind](https://github.com/jingyaogong/minimind) — Train a small LLM from scratch in pure PyTorch: pretraining, SFT, LoRA, DPO, RL
+- [kelseyhightower/kubernetes-the-hard-way](https://github.com/kelseyhightower/kubernetes-the-hard-way) — Bootstrap a Kubernetes cluster by hand, step by step
 - [pcottle/learnGitBranching](https://github.com/pcottle/learnGitBranching) — Interactive git visualization and tutorial
 - [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) — Curated list of project-based tutorials
 - [tensorflow/playground](https://github.com/tensorflow/playground) — Play with a neural network in the browser
