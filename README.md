@@ -193,6 +193,7 @@ No bloat — only what's genuinely useful.
 - [AwesomeHomelab/awesome-homelab](https://github.com/AwesomeHomelab/awesome-homelab) — Curated list of open-source apps for homelabs
 - [C4illin/ConvertX](https://github.com/C4illin/ConvertX) — Self-hosted file converter supporting 1000+ formats
 - [cunnie/sslip.io](https://github.com/cunnie/sslip.io) — DNS server that maps embedded IP addresses in hostnames
+- [immich-app/immich](https://github.com/immich-app/immich) — Self-hosted photo and video backup with mobile apps, Google Photos alternative
 - [is-a-dev/register](https://github.com/is-a-dev/register) — Free .is-a.dev subdomains for developers
 - [juanfont/headscale](https://github.com/juanfont/headscale) — Self-hosted Tailscale control server
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) — Self-hosted uptime monitoring tool
